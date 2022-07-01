@@ -3,14 +3,14 @@ Welcome to the AMZN wiki!
 
 # AMZN Design Documents
 
-### (Placeholder for live Link)
+* ### (Placeholder for live Link)
 
-### MVP List
+* ### [MVP List](https://github.com/AlchemR/AMZN/wiki/MVP-List)
 
-### Schema
+* ### [Schema](https://github.com/AlchemR/AMZN/wiki/Schema)
 
-### Sample State
+* ### [Sample State](https://github.com/AlchemR/AMZN/wiki/Sample-State)
 
-### FrontEnd Routes and Backend Components
+* ### [FrontEnd Routes and Backend Components](https://github.com/AlchemR/AMZN/wiki/FrontEnd-Routes-and-Components)
 
-### Backend Routes
+* ### [BackEnd Routes](https://github.com/AlchemR/AMZN/wiki/Backend-Routes)
