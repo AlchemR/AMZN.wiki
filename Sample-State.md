@@ -1,1 +1,50 @@
 Placeholder for Sample State
+
+```
+{
+ShoppingCartID: {    
+    {
+    productID:10,
+    (product)productDescription: "A preserved leg of Iberco Ham"
+    (product)Price: 368.99
+    quantity:1, 
+    user ID:1
+    }
+    {
+    productID: 114, 
+    (product)productDescription: "Canned Spam with easy open lid, 12 pack"
+(product)Price: 24.24
+    quantity: 2, 
+    user ID: 1
+    }
+    {
+    productID: 200, 
+    (product)productDescription: "Artesinal Kraft Macaroni and Cheese, 2 pack"
+(product)Price: 4.12
+    quantity: 12, 
+    user ID: 1
+    }
+  
+}
+currentItem: {
+productID: 33
+title: "Black truffle Olive oil"
+description: "Black Truffle Oil - Black Truffle Infused Olive Oil - Gourmet Dressing, Seasoning, Marinade, or Drizzle, Non-GMO, Gluten-Free, 6 fl.oz"
+Details_Description	: " Only The Best Ingredients. It’s a delicate blend of olive oil and real black winter truffle. No artificial flavors here. We carefully selected neutral-flavored olive oil as a base to let that pure truffle goodness shine through. This Oil is All-natural, non-GMO, trans fat-free, cholesterol-free, sugar-free, sodium-free and gluten-free." 
+price: 12.00
+categories: [3,4,7,12]
+In Stock: true
+Reviews: [ 2, 92, 100, 113, 117]
+}
+Current_User: {
+    id: 42
+    username: ""
+    session_token: .....
+}
+  
+SavedForLater:{
+    (savedForLaterBucket)id: 
+    product_id: [132,22,66,88]
+}
+}
+```
