@@ -1,6 +1,8 @@
 
 ```javascript
 {
+
+  Entities:{}
 ShoppingCartId: {    
     {
     productId:10,
@@ -36,15 +38,29 @@ currentItem: {
     inStock: true
     Reviews: [ 2, 92, 100, 113, 117]
     }
-Current_User: {
-    id: 42
-    username: ""
-    sessionToken: .....
-}
+
   
 SavedForLater:{
     (savedForLaterBucket)id: 
     productId: [132,22,66,88]
 }
 }
+}
+
+errors:{
+  login: ["Invalid username/password"]
+}
+
+session:{
+  currentUserId: 42
+    username: ""
+    sessionToken: .....
+}
 ```
+
+
+
+
+
+
+
