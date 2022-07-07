@@ -26,15 +26,16 @@ ShoppingCartId: {
   
 }
 currentItem: {
-productID: 33
-title: "Black truffle Olive oil"
-description: "Black Truffle Oil - Black Truffle Infused Olive Oil - Gourmet Dressing, Seasoning, Marinade, or Drizzle, Non-GMO, Gluten-Free, 6 fl.oz"
-DetailsDescription	: " Only The Best Ingredients. It’s a delicate blend of olive oil and real black winter truffle. No artificial flavors here. We carefully selected neutral-flavored olive oil as a base to let that pure truffle goodness shine through. This Oil is All-natural, non-GMO, trans fat-free, cholesterol-free, sugar-free, sodium-free and gluten-free." 
-price: 12.00
-categories: [3,4,7,12]
-inStock: true
-Reviews: [ 2, 92, 100, 113, 117]
-}
+    productID: 33
+    title: "Black truffle Olive oil"
+    description: "Black Truffle Oil - Black Truffle Infused Olive Oil - Gourmet Dressing, Seasoning, Marinade, or Drizzle, Non-GMO, Gluten-Free, 6 fl.oz"
+    DetailsDescription	: " Only The Best Ingredients. It’s a delicate blend of olive oil and real black winter truffle. No artificial flavors 
+    here. We carefully selected neutral-flavored olive oil as a base to let that pure truffle goodness shine through. This Oil is All-natural, non-GMO, trans fat-free, cholesterol-free, sugar-free, sodium-free and gluten-free." 
+    price: 12.00
+    categories: [3,4,7,12]
+    inStock: true
+    Reviews: [ 2, 92, 100, 113, 117]
+    }
 Current_User: {
     id: 42
     username: ""
