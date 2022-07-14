@@ -2,8 +2,8 @@
 ```javascript
 {
 
-  Entities:{
-    ShoppingCartId: {    
+  entities:{
+    shoppingCartId: {    
     {
         productId:10,
         (product)productDescription: "A preserved leg of Iberco Ham"
@@ -38,7 +38,7 @@
       }
 
   
-      SavedForLater:{
+      savedForLater:{
         (savedForLaterBucket)id: 
         productId: [132,22,66,88]
       }
