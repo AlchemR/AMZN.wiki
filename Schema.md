@@ -62,7 +62,7 @@
 
 | `Column name`                     	| `Data Type` 	| `Details`    	|
 |---------------------------------	|-----------	|------------	|
-| id                              	| integer   	| null:false 	|
+| id                              	| integer   	| null:false , primary key	|
 | user_id                         	| integer   	| null:false , foreign key	|
 | product_id                   	| integer   	| null:false , foreign key	|
 | review_header                   	| string    	| null:false 	|
@@ -80,9 +80,9 @@
 
 | `Column name`      	| `Data Type` 	| `Details`    	|
 |------------------	|-----------	|------------	|
-| id               	| integer   	| null:false 	|
-| shopping_cart_id 	| integer   	| null:false 	|
-| user_id          	| integer   	| null:false 	|
+| id               	| integer   	| null:false, primary key	|
+| shopping_cart_id 	| integer   	| null:false , foreign key	|
+| user_id          	| integer   	| null:false , foreign key	|
 | product_id       	| integer   	| null:false 	|
 | rating_filter    	| integer   	| ????       	|
 | saved_for_later  	| integer   	| ????       	|
@@ -92,9 +92,9 @@
 ### Bonus: `saved_for_later`
 | `Column name` 	| `Data Type` 	| `Details`    	|
 |-------------	|-----------	|------------	|
-| id          	| integer   	| null:false 	|
+| id          	| integer   	| null:false , primary key	|
 | purchased   	| boolean   	| null:false 	|
-| user_id     	| integer   	| null:false 	|
+| user_id     	| integer   	| null:false , foreign key	|
 | product_id  	| integer   	| null:false 	|
 | created_at  	| datetime  	| null:false 	|
 | updated_at  	| datetime  	| null:false 	|
